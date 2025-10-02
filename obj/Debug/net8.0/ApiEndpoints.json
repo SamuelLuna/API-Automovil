@@ -1,0 +1,97 @@
+[
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "Create",
+    "RelativePath": "api/v1/automovil",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AutomovilAPI.Dto.AutomovilCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "GetAll",
+    "RelativePath": "api/v1/automovil",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "Delete",
+    "RelativePath": "api/v1/automovil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "Update",
+    "RelativePath": "api/v1/automovil/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "AutomovilAPI.Dto.AutomovilUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/automovil/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AutomovilAPI.Controllers.AutomovilController",
+    "Method": "GetByChasis",
+    "RelativePath": "api/v1/automovil/chasis/{numeroChasis}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroChasis",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
